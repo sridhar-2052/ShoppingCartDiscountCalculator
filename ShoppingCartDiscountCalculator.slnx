@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ShoppingApp.Tests/ShoppingApp.Tests.csproj" />
+  <Project Path="ShoppingApp/ShoppingApp.csproj" />
+</Solution>
